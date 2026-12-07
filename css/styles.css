@@ -319,6 +319,50 @@ main {
     margin: -12px 0 24px;
 }
 
+/* Enlace discreto para quien llega como cliente y no como reclutador. */
+.hero-clientes {
+    margin-top: 16px;
+    font-size: 0.9rem;
+}
+
+.hero-clientes a {
+    color: var(--tenue);
+}
+
+.hero-clientes a:hover {
+    color: var(--acento-texto);
+}
+
+/* Sección para clientes */
+.servicios .tarjeta-mini {
+    display: flex;
+    flex-direction: column;
+}
+
+.servicios .tarjeta-mini p {
+    color: var(--tenue);
+    font-size: 0.94rem;
+}
+
+.servicios .tarjeta-mini .tarjeta-mini-titulo {
+    color: var(--texto);
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.servicios .tarjeta-mini .cap-link {
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+.servicios-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
 /* Correo visible como botón: un ícono no basta para que te escriban. */
 .contacto-correo {
     margin-top: 22px;
