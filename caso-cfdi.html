@@ -105,7 +105,7 @@
                 <div class="comp-col comp-despues">
                     <p class="comp-titulo">Después · un sistema web auditable</p>
                     <ul>
-                        <li><strong>26 tablas, 94 endpoints y 32 pantallas</strong> sobre PostgreSQL</li>
+                        <li><strong>Más de 40 tablas, 129 endpoints y 38 pantallas</strong> sobre PostgreSQL</li>
                         <li>Folios con secuencias de la base de datos: sin colisiones</li>
                         <li>Cualquier factura se recorre hasta su cotización de origen</li>
                         <li>Las 17 empresas sobre un solo modelo, sin duplicar la lógica</li>
@@ -205,7 +205,7 @@
             <h2>Lo que entrego antes del código</h2>
             <p>
                 Cada módulo tiene su especificación: qué resuelve, las reglas de negocio numeradas y los criterios
-                de aceptación. Son 24, y cada criterio está ligado a una prueba automática. Este es un fragmento
+                de aceptación. Son 30, y cada criterio está ligado a una prueba automática. Este es un fragmento
                 adaptado de la de recepción en obra.
             </p>
 
@@ -281,25 +281,25 @@
 
                     <rect x="324" y="44" width="122" height="70" rx="8" class="svg-caja" />
                     <text x="385" y="68" class="svg-etiqueta" text-anchor="middle">PostgreSQL</text>
-                    <text x="385" y="86" class="svg-nota" text-anchor="middle">26 tablas</text>
+                    <text x="385" y="86" class="svg-nota" text-anchor="middle">40+ tablas</text>
                     <text x="385" y="101" class="svg-nota" text-anchor="middle">CTE recursivos</text>
 
                     <line x1="452" y1="79" x2="472" y2="79" class="svg-linea" marker-end="url(#flecha-arq)" />
 
                     <rect x="478" y="44" width="110" height="70" rx="8" class="svg-caja" />
                     <text x="533" y="68" class="svg-etiqueta" text-anchor="middle">FastAPI</text>
-                    <text x="533" y="86" class="svg-nota" text-anchor="middle">94 endpoints</text>
+                    <text x="533" y="86" class="svg-nota" text-anchor="middle">129 endpoints</text>
                     <text x="533" y="101" class="svg-nota" text-anchor="middle">SQL explícito</text>
 
                     <line x1="594" y1="79" x2="614" y2="79" class="svg-linea" marker-end="url(#flecha-arq)" />
 
                     <rect x="620" y="44" width="90" height="70" rx="8" class="svg-caja" />
                     <text x="665" y="74" class="svg-etiqueta" text-anchor="middle">Next.js</text>
-                    <text x="665" y="92" class="svg-nota" text-anchor="middle">32 pantallas</text>
+                    <text x="665" y="92" class="svg-nota" text-anchor="middle">38 pantallas</text>
 
                     <rect x="152" y="176" width="150" height="58" rx="8" class="svg-caja svg-caja-diseno" />
                     <text x="227" y="200" class="svg-etiqueta" text-anchor="middle">Descarga Masiva</text>
-                    <text x="227" y="218" class="svg-nota" text-anchor="middle">SAT con e.firma · diseñado</text>
+                    <text x="227" y="218" class="svg-nota" text-anchor="middle">SAT · listo, sin activar</text>
                     <line x1="227" y1="170" x2="227" y2="120" class="svg-linea svg-linea-diseno"
                         marker-end="url(#flecha-arq)" />
 
@@ -309,7 +309,7 @@
                     <line x1="533" y1="120" x2="533" y2="170" class="svg-linea" marker-end="url(#flecha-arq)" />
                 </svg>
                 <figcaption>El recorrido de un comprobante. La línea punteada es el conector con el SAT: está
-                    diseñado y aún no en uso.</figcaption>
+                    construido y publicado, y se activa con la e.firma del grupo.</figcaption>
             </figure>
 
             <div class="tarjetas-mini tarjetas-tres">
@@ -342,6 +342,21 @@
                     <p class="tarjeta-mini-titulo">Documentación legal y accesos</p>
                     <p>Semáforo de vencimientos con avisos por correo, usuarios por invitación y perfiles que solo
                         ven lo suyo.</p>
+                </div>
+                <div class="tarjeta-mini">
+                    <p class="tarjeta-mini-titulo">Estatus en el SAT</p>
+                    <p>Una tarea diaria consulta si cada factura sigue vigente. Las canceladas tienen su pantalla,
+                        con la factura que probablemente la reemplazó.</p>
+                </div>
+                <div class="tarjeta-mini">
+                    <p class="tarjeta-mini-titulo">Expediente y auditoría</p>
+                    <p>Cada operación reúne su factura original, evidencias y remisión. Queda registrado quién vio
+                        o descargó qué, y el historial de cambios.</p>
+                </div>
+                <div class="tarjeta-mini">
+                    <p class="tarjeta-mini-titulo">Estadísticas e informes</p>
+                    <p>Lo vendido contra lo comprado, de qué y a quién, e informes en Excel de facturas recibidas
+                        y emitidas.</p>
                 </div>
             </div>
         </section>
@@ -461,7 +476,7 @@
                 </div>
                 <div class="tarjeta-mini">
                     <p class="tarjeta-mini-titulo">El porqué, por escrito</p>
-                    <p>24 especificaciones por módulo y una bitácora de decisiones dentro del repositorio.</p>
+                    <p>30 especificaciones por módulo y una bitácora de decisiones dentro del repositorio.</p>
                 </div>
             </div>
         </section>
@@ -490,7 +505,7 @@
                 </li>
                 <li>
                     <span class="paso-titulo">Construcción con pruebas</span>
-                    <span class="paso-texto">315 pruebas contra una base PostgreSQL real, no contra
+                    <span class="paso-texto">Cerca de 500 pruebas contra una base PostgreSQL real, no contra
                         simulaciones.</span>
                 </li>
                 <li>
@@ -500,7 +515,10 @@
                 </li>
             </ol>
 
-            <h3 class="caso-subtitulo">Versiones publicadas</h3>
+            <h3 class="caso-subtitulo">20 versiones publicadas</h3>
+            <p>
+                Desde que entró en producción, casi todo lo publicado sale de lo que pide el equipo que lo usa.
+            </p>
             <ol class="versiones">
                 <li><span class="version-num">v1.0</span><span class="version-fecha">20 oct 2026</span>
                     <span class="version-txt">Primera versión completa: ingesta, cadenas, trazabilidad y
@@ -509,15 +527,21 @@
                         2026</span>
                     <span class="version-txt">En producción, con la interfaz rediseñada, captura, recepción en obra
                         y perfiles.</span></li>
-                <li><span class="version-num">v2.1</span><span class="version-fecha">11 nov 2026</span>
-                    <span class="version-txt">Ajustes del PDF y avisos de vencimiento por correo ya en
-                        producción.</span></li>
-                <li><span class="version-num">v2.2</span><span class="version-fecha">16 nov 2026</span>
-                    <span class="version-txt">Lo que pidió el equipo usuario en la reunión de noviembre: descargas
-                        por factura y por periodo.</span></li>
-                <li><span class="version-num">v2.3</span><span class="version-fecha">17 nov 2026</span>
-                    <span class="version-txt">Errores internos visibles para quien administra y ajustes de
-                        captura.</span></li>
+                <li><span class="version-num">v2.1 – 2.3</span><span class="version-fecha">11 – 17 nov</span>
+                    <span class="version-txt">Avisos de vencimiento por correo y descargas por factura y por
+                        periodo.</span></li>
+                <li><span class="version-num">v2.4 – 2.9</span><span class="version-fecha">20 – 21 nov</span>
+                    <span class="version-txt">Tras la reunión de implementación: carga rehecha, expediente de la
+                        operación, registro de consultas, QR en la remisión y estatus en el SAT.</span></li>
+                <li><span class="version-num">v2.10 – 2.11</span><span class="version-fecha">22 nov</span>
+                    <span class="version-txt">Conector de Descarga Masiva del SAT e historial de
+                        actividad.</span></li>
+                <li><span class="version-num">v2.12 – 2.15</span><span class="version-fecha">25 nov</span>
+                    <span class="version-txt">Firmas de los documentos, fusión de obras duplicadas, estadísticas y
+                        bandeja de productos por grupos.</span></li>
+                <li><span class="version-num">v2.16 – 2.17</span><span class="version-fecha">3 dic</span>
+                    <span class="version-txt">Informes en Excel, y la plataforma avisa qué versión es y qué
+                        mejoró.</span></li>
             </ol>
 
             <div class="tarjetas-mini tarjetas-tres">
@@ -532,9 +556,9 @@
                         publicación queda etiquetada.</p>
                 </div>
                 <div class="tarjeta-mini">
-                    <p class="tarjeta-mini-titulo">Bitácora y pendientes</p>
-                    <p>Cada decisión y cada pregunta abierta para el cliente quedan escritas en el repositorio, con
-                        su fecha.</p>
+                    <p class="tarjeta-mini-titulo">Bitácora, pendientes y respaldo</p>
+                    <p>Cada decisión y cada pregunta abierta para el cliente quedan escritas con su fecha. La base
+                        se respalda a diario.</p>
                 </div>
             </div>
 
@@ -551,7 +575,7 @@
                 Lo construí con <strong>Claude Code</strong>, trabajando solo. Un año antes mi terreno era HTML, CSS y
                 JavaScript. El método fue este:
             </p>
-            <ol class="pasos">
+            <ol class="pasos pasos-cuatro">
                 <li>
                     <span class="paso-titulo">Reglas por escrito</span>
                     <span class="paso-texto">Las reglas de negocio y fiscales viven en un <code>CLAUDE.md</code>
@@ -565,6 +589,11 @@
                     <span class="paso-titulo">Verifico contra datos reales</span>
                     <span class="paso-texto">Probar contra la base real sacó errores que un
                         entorno limpio no muestra.</span>
+                </li>
+                <li>
+                    <span class="paso-titulo">Procedimientos versionados</span>
+                    <span class="paso-texto">Publicar, revisar un respaldo o diagnosticar un fallo mudo se hacen
+                        siempre igual: son instrucciones guardadas en el repositorio.</span>
                 </li>
             </ol>
             <p>
@@ -581,22 +610,23 @@
                     <span class="cifra-lbl">empresas sobre un solo sistema</span>
                 </div>
                 <div class="cifra">
-                    <span class="cifra-num">0</span>
-                    <span class="cifra-lbl">duplicados: el UUID es la llave natural</span>
+                    <span class="cifra-num">20</span>
+                    <span class="cifra-lbl">versiones publicadas</span>
                 </div>
                 <div class="cifra">
-                    <span class="cifra-num">315</span>
+                    <span class="cifra-num">490+</span>
                     <span class="cifra-lbl">pruebas automáticas</span>
                 </div>
                 <div class="cifra">
-                    <span class="cifra-num">24</span>
+                    <span class="cifra-num">30</span>
                     <span class="cifra-lbl">especificaciones por módulo</span>
                 </div>
             </div>
             <p class="caso-pendiente">
                 <strong>Estado actual:</strong> en producción desde noviembre de 2026 y aprobado por el cliente. La
-                fase de ahora es la adopción: acompañar al equipo que lo va a usar a diario. Queda pendiente el
-                conector de Descarga Masiva del SAT, que está diseñado.
+                fase de ahora es la adopción: acompañar al equipo que lo usa a diario y publicar lo que pide. El
+                conector de Descarga Masiva del SAT ya está construido; se activa cuando el grupo entregue su
+                e.firma.
             </p>
         </section>
 

@@ -1213,6 +1213,50 @@ main .social-icons #Platzi {
     border-bottom: none;
 }
 
+/* Miniatura de cada proyecto: una pantalla real dice más que la descripción. */
+.tablero-mini {
+    display: block;
+    max-width: 240px;
+    margin-bottom: 10px;
+}
+
+.tablero-mini img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--borde);
+    border-radius: 6px;
+}
+
+.tablero-mini-vacia {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 10;
+    padding: 10px;
+    border: 1px dashed var(--borde);
+    border-radius: 6px;
+    color: #8b8b93;
+    font-size: 0.8rem;
+    font-weight: normal;
+    text-align: center;
+}
+
+a.tablero-mini:hover img {
+    border-color: var(--acento-texto);
+}
+
+.tablero-pronto {
+    color: #8b8b93;
+    font-size: 0.85rem;
+    white-space: normal;
+}
+
+@media (min-width: 721px) {
+    .tablero-tabla tbody th {
+        width: 27%;
+    }
+}
+
 .tablero-nombre {
     display: block;
     color: var(--texto);
@@ -1301,6 +1345,15 @@ main .social-icons #Platzi {
     .tablero-tabla tr {
         padding: 16px 0;
         border-bottom: 1px solid var(--borde);
+    }
+
+    .tablero-mini {
+        max-width: none;
+    }
+
+    .tablero-mini-vacia {
+        aspect-ratio: auto;
+        padding: 14px;
     }
 
     .tablero-tabla tbody tr:last-child {
@@ -1536,7 +1589,7 @@ main .social-icons #Platzi {
 
 .versiones li {
     display: grid;
-    grid-template-columns: 56px 104px 1fr;
+    grid-template-columns: 118px 96px 1fr;
     gap: 6px 14px;
     align-items: baseline;
     padding: 11px 16px;
@@ -1549,6 +1602,7 @@ main .social-icons #Platzi {
 }
 
 .version-num {
+    white-space: nowrap;
     font-family: Consolas, "Courier New", monospace;
     font-weight: bold;
     color: var(--texto);
@@ -1586,7 +1640,7 @@ main .social-icons #Platzi {
     }
 
     .versiones li {
-        grid-template-columns: 56px 1fr;
+        grid-template-columns: 118px 1fr;
     }
 
     .version-txt {
