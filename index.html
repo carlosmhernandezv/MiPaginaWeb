@@ -204,8 +204,7 @@
         <section id="capacidades" class="seccion" aria-labelledby="cap-titulo">
             <h2 id="cap-titulo">Lo que desarrollo</h2>
             <p class="seccion-intro">
-                Siete capacidades, cada una con su evidencia en un caso real. Empiezo por el análisis: entender el
-                negocio antes de escribir código es el trabajo que más me interesa.
+                Siete capacidades, cada una con su evidencia en un caso real.
             </p>
 
             <div class="cap-grid">
@@ -214,11 +213,10 @@
                     <h3>Análisis funcional y especificación</h3>
                     <p>
                         Levanto el proceso con quien lo opera y lo dejo por escrito antes del código: historias de
-                        usuario, reglas de negocio numeradas y criterios de aceptación. El sistema de CFDI tiene 30
-                        especificaciones, una por módulo, y cada criterio está ligado a una prueba.
+                        usuario, reglas numeradas y criterios de aceptación ligados a pruebas.
                     </p>
                     <p class="cap-stack">Levantamiento · historias de usuario · reglas de negocio · criterios de
-                        aceptación · modelado de procesos</p>
+                        aceptación</p>
                     <a class="cap-link" href="caso-cfdi.html#entregables">Ver una especificación real</a>
                     <a class="cap-link" href="caso-micomercializadora.html#requerimientos">Ver la evidencia:
                         MiComercializadora</a>
@@ -227,24 +225,20 @@
                 <article class="cap-card cap-destacada">
                     <h3>Prototipos en Figma</h3>
                     <p>
-                        Diseño la interfaz pantalla por pantalla antes de programar: escritorio, tableta y móvil, con
-                        un sistema de diseño propio. Así el cliente aprueba cómo va a trabajar antes de que exista una
-                        línea de código.
+                        Diseño cada pantalla antes de programar, para que el cliente vea cómo va a trabajar antes de
+                        que exista código.
                     </p>
-                    <p class="cap-stack">Figma · flujos de usuario · sistema de diseño · validación con el cliente</p>
+                    <p class="cap-stack">Figma · flujos de usuario · sistema de diseño</p>
                     <a class="cap-link" href="caso-cfdi.html#interfaz">Ver la evidencia</a>
                 </article>
 
                 <article class="cap-card">
                     <h3>Facturación electrónica CFDI 4.0 y DIAN</h3>
                     <p>
-                        En México, ingesta de CFDI 3.3 y 4.0 sin duplicados, clasificación según los catálogos del
-                        SAT, consulta diaria del estatus de cada factura y conector de Descarga Masiva. En
-                        Colombia, facturación DIAN de punta a punta contra un proveedor simulado, lista para
-                        conectarse a Alegra.
+                        CFDI en México, con estatus y Descarga Masiva del SAT. DIAN en Colombia, de punta a punta
+                        contra un proveedor simulado.
                     </p>
-                    <p class="cap-stack">XML · catálogos <code>c_ClaveProdServ</code> y <code>c_ClaveUnidad</code> ·
-                        servicios web del SAT · DIAN</p>
+                    <p class="cap-stack">XML · catálogos y servicios web del SAT · DIAN</p>
                     <a class="cap-link" href="caso-cfdi.html#que-construi">Ver la evidencia: CFDI</a>
                     <a class="cap-link" href="caso-micomercializadora.html#que-construi">Ver la evidencia: DIAN</a>
                 </article>
@@ -252,23 +246,20 @@
                 <article class="cap-card">
                     <h3>Migración de legados y modelado de datos</h3>
                     <p>
-                        Ingeniería inversa de un <code>.xlsm</code> en operación —24 módulos VBA, cerca de 7.000
-                        líneas y 23 hojas— convertido en un modelo de más de 40 tablas: folios con secuencia real en vez de
-                        <code>MAX+1</code> y trazabilidad con una consulta recursiva.
+                        De un Excel con cerca de 7.000 líneas de VBA a un modelo de más de 40 tablas, con
+                        trazabilidad por consulta recursiva.
                     </p>
-                    <p class="cap-stack">VBA · Excel · PostgreSQL · CTE recursivos · triggers · Alembic</p>
+                    <p class="cap-stack">VBA · Excel · PostgreSQL · CTE recursivos · Alembic</p>
                     <a class="cap-link" href="caso-cfdi.html#modelo">Ver la evidencia</a>
                 </article>
 
                 <article class="cap-card">
                     <h3>Construcción de sistemas</h3>
                     <p>
-                        Del análisis al sistema en uso: 129 endpoints y 38 pantallas en el sistema de CFDI, y 8
-                        módulos en la plataforma de mi comercializadora. Con generación de documentos en PDF,
-                        perfiles con acceso negado por omisión y entornos reproducibles con Docker.
+                        Del análisis al sistema en uso: 129 endpoints y 38 pantallas en el de CFDI, y 8 módulos en
+                        mi comercializadora.
                     </p>
-                    <p class="cap-stack">Python · FastAPI · SQLAlchemy Core · TypeScript · Next.js 16 · React · Prisma
-                        · Tailwind · Docker</p>
+                    <p class="cap-stack">Python · FastAPI · TypeScript · Next.js · React · Prisma · Docker</p>
                     <a class="cap-link" href="caso-cfdi.html#decisiones">Ver la evidencia: CFDI</a>
                     <a class="cap-link" href="caso-micomercializadora.html#decisiones">Ver la evidencia:
                         MiComercializadora</a>
@@ -277,12 +268,10 @@
                 <article class="cap-card">
                     <h3>Calidad, versiones y despliegue</h3>
                     <p>
-                        Más de 970 pruebas automáticas entre los dos sistemas: cerca de 500 en el de CFDI, contra una
-                        base PostgreSQL real, y 471 en MiComercializadora. Nada se publica si no pasan: el
-                        despliegue es automático y cada una de las 20 versiones queda etiquetada.
+                        Más de 970 pruebas automáticas. Nada se publica si no pasan, y cada una de las 20 versiones
+                        queda etiquetada.
                     </p>
-                    <p class="cap-stack">pytest · Vitest · Playwright · axe · GitHub Actions · versiones etiquetadas
-                    </p>
+                    <p class="cap-stack">pytest · Vitest · Playwright · GitHub Actions</p>
                     <a class="cap-link" href="caso-cfdi.html#desarrollo">Ver cómo se desarrolló: CFDI</a>
                     <a class="cap-link" href="caso-micomercializadora.html#desarrollo">Ver cómo se desarrolló:
                         MiComercializadora</a>
@@ -291,17 +280,10 @@
                 <article class="cap-card cap-destacada cap-ancha">
                     <h3>Desarrollo asistido por IA</h3>
                     <p>
-                        Uso Claude Code como herramienta de desarrollo diaria. La clave no es pedir código, es
-                        dirigirlo: escribo primero las reglas de negocio y las restricciones legales, reviso cada
-                        decisión y verifico los resultados contra los datos reales y contra las pruebas.
+                        Dirijo a Claude Code con las reglas por escrito, reviso cada decisión y verifico contra los
+                        datos reales y las pruebas. El modelo lo asigno según el riesgo de la tarea.
                     </p>
-                    <p>
-                        Asigno el modelo según el riesgo de la tarea: el más capaz para lo que toca dinero, seguridad
-                        o integraciones, y uno más ágil para tareas acotadas. La IA acelera la ejecución; el criterio
-                        del dominio sigue siendo mío.
-                    </p>
-                    <p class="cap-stack">Claude Code · documentos de contexto · MCP · asignación de modelo por riesgo
-                    </p>
+                    <p class="cap-stack">Claude Code · documentos de contexto · asignación de modelo por riesgo</p>
                     <a class="cap-link" href="caso-cfdi.html#proceso">Ver la evidencia: CFDI</a>
                     <a class="cap-link" href="caso-micomercializadora.html#proceso">Ver la evidencia:
                         MiComercializadora</a>
