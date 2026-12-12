@@ -6,14 +6,14 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Caso: trazabilidad documental y CFDI 4.0 | Carlos M. Hernández V.</title>
+    <title>Caso: gestión documental y trazabilidad | Carlos M. Hernández V.</title>
     <meta name="description"
-        content="Cómo reemplacé un Excel con 7.000 líneas de macros VBA por un sistema de trazabilidad documental con ingestión de CFDI 4.0, para un grupo empresarial del sector construcción en México.">
+        content="Cómo transformé un Excel con cerca de 7.000 líneas de VBA en un sistema web de gestión documental y trazabilidad de compras y ventas para un grupo empresarial en México.">
 
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Caso: trazabilidad documental y CFDI 4.0">
+    <meta property="og:title" content="Caso: gestión documental y trazabilidad">
     <meta property="og:description"
-        content="Migración de un Excel con 7.000 líneas de VBA a un sistema web en producción, con ingesta de CFDI y trazabilidad completa entre documentos.">
+        content="De un Excel con 7.000 líneas de VBA a un sistema web en producción que concentra la documentación de un grupo empresarial y la deja lista para auditar.">
     <link rel="canonical" href="https://carlosmhernandezv.com/caso-cfdi.html">
     <meta property="og:url" content="https://carlosmhernandezv.com/caso-cfdi.html">
     <meta property="og:image" content="https://carlosmhernandezv.com/img/og/cfdi.png">
@@ -47,11 +47,12 @@
 
         <header class="caso-hero">
             <p class="caso-kicker">Caso de estudio</p>
-            <h1>Del Excel de 7.000 líneas a un sistema de trazabilidad fiscal</h1>
+            <h1>Del Excel con macros a un gestor documental fácil de auditar</h1>
             <p class="caso-bajada">
-                Un grupo empresarial del sector construcción en México operaba toda su documentación comercial
-                desde un solo archivo <code>.xlsm</code>. Este es el sistema que diseñé y construí para
-                reemplazarlo, en producción desde noviembre de 2026.
+                Un grupo empresarial del sector construcción en México necesitaba concentrar su documentación
+                comercial y poder auditarla sin buscar archivo por archivo. La primera solución la construí en
+                Excel con macros VBA; este es el sistema web en que la transformé, en producción desde noviembre
+                de 2026.
             </p>
             <span class="badge badge-vivo">En producción desde noviembre de 2026 · en adopción por el equipo</span>
         </header>
@@ -71,14 +72,17 @@
             <p class="caso-resumen-titulo">En 30 segundos</p>
             <dl>
                 <dt>Problema</dt>
-                <dd>Todo el grupo operaba su documentación comercial desde un Excel con cerca de 7.000 líneas de
-                    VBA, con folios que colisionaban y sin trazabilidad entre documentos.</dd>
+                <dd>La documentación comercial del grupo vivía en un Excel con cerca de 7.000 líneas de VBA, la
+                    primera solución que construí para ellos. Dos capturas a la vez podían repetir un folio, y no
+                    había trazabilidad entre documentos.</dd>
                 <dt>Qué hice</dt>
-                <dd>Ingeniería inversa del legado, especificación por módulo, prototipo en Figma, construcción,
-                    migración de los datos y puesta en producción.</dd>
+                <dd>La transformé en un sistema web: levantamiento, especificación por módulo, prototipo en Figma,
+                    construcción, migración de los datos, pruebas de aceptación con el usuario y puesta en
+                    producción.</dd>
                 <dt>Resultado</dt>
-                <dd>En producción y aprobado por el cliente. Cualquier factura se recorre hasta su cotización de
-                    origen, con folios sin colisiones y todas las empresas del grupo sobre un solo modelo.</dd>
+                <dd>En producción y aprobado por el cliente. La documentación del grupo se consulta y se audita desde
+                    un solo sistema: cualquier factura se recorre hasta su cotización de origen en una búsqueda,
+                    con folios sin colisiones.</dd>
                 <dt>Stack</dt>
                 <dd>Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Next.js 16 · React · Docker · pytest ·
                     GitHub Actions</dd>
@@ -89,7 +93,8 @@
             <h2>El problema</h2>
             <p class="caso-entrada">
                 Las empresas del grupo gestionaban cotizaciones, órdenes de compra, remisiones y facturas
-                dentro de un único libro de Excel con macros, en uso diario.
+                dentro de un único libro de Excel con macros. Ese libro lo construí yo y estuvo en uso diario; estos
+                fueron los límites que llevaron a rediseñarlo.
             </p>
 
             <div class="comparativa">
@@ -99,7 +104,7 @@
                         <li><strong>24 módulos VBA</strong>, cerca de 7.000 líneas y 23 hojas de cálculo</li>
                         <li>Folios con <code>MAX + 1</code>: dos capturas al mismo tiempo, el mismo número</li>
                         <li>De qué cotización venía una factura solo lo sabía quien la capturó</li>
-                        <li>Catálogos incompletos; las abreviaturas correctas estaban enterradas en una función VBA</li>
+                        <li>Los catálogos vivían dentro del código: las abreviaturas estaban en una función VBA</li>
                     </ul>
                 </div>
                 <div class="comp-col comp-despues">
@@ -119,7 +124,8 @@
             <div class="tarjetas-mini">
                 <div class="tarjeta-mini">
                     <p class="tarjeta-mini-titulo">La fuente de verdad es fiscal</p>
-                    <p>Un CFDI timbrado no se corrige: se conserva íntegro. Todo lo demás vive aparte.</p>
+                    <p>El sistema no emite facturas: las recibe ya timbradas. Un CFDI no se corrige: se conserva íntegro,
+                        y todo lo demás vive aparte.</p>
                 </div>
                 <div class="tarjeta-mini">
                     <p class="tarjeta-mini-titulo">Varias empresas, un modelo</p>
@@ -441,7 +447,7 @@
                 despachadas.
             </p>
             <p>
-                Para llegar ahí pregunté antes de suponer. Varias cosas que parecían datos sucios eran reglas reales
+                Para llegar ahí pregunté antes de suponer. Varias cosas que parecían inconsistencias eran reglas reales
                 del negocio: una obra la trabajan varias constructoras y en una obra firma más de una persona.
             </p>
             <p class="caso-leccion">
@@ -489,9 +495,9 @@
             </p>
             <ol class="pasos pasos-cinco">
                 <li>
-                    <span class="paso-titulo">Análisis del legado</span>
-                    <span class="paso-texto">Lectura del VBA y de las hojas, y preguntas al cliente sobre cada regla
-                        dudosa.</span>
+                    <span class="paso-titulo">Análisis del Excel</span>
+                    <span class="paso-texto">Relectura del VBA y de las hojas, y preguntas al cliente sobre cada
+                        regla del negocio.</span>
                 </li>
                 <li>
                     <span class="paso-titulo">Especificación</span>
@@ -510,8 +516,8 @@
                 </li>
                 <li>
                     <span class="paso-titulo">Publicación</span>
-                    <span class="paso-texto">Ensayo de la migración con un respaldo, y después la versión
-                        etiquetada.</span>
+                    <span class="paso-texto">Pruebas de aceptación con el usuario, ensayo de la migración con un
+                        respaldo, y después la versión etiquetada.</span>
                 </li>
             </ol>
 
@@ -572,8 +578,8 @@
         <section id="proceso" class="caso-seccion">
             <h2>Cómo trabajé con la IA</h2>
             <p>
-                Lo construí con <strong>Claude Code</strong>, trabajando solo. Un año antes mi terreno era HTML, CSS y
-                JavaScript. El método fue este:
+                Lo construí con <strong>Claude Code</strong>, trabajando solo. Un año antes mi terreno era HTML, CSS, JavaScript
+                y las macros de Excel. El método fue este:
             </p>
             <ol class="pasos pasos-cuatro">
                 <li>
@@ -607,7 +613,7 @@
             <div class="cifras">
                 <div class="cifra">
                     <span class="cifra-num">~7.000</span>
-                    <span class="cifra-lbl">líneas de VBA reemplazadas</span>
+                    <span class="cifra-lbl">líneas de VBA transformadas</span>
                 </div>
                 <div class="cifra">
                     <span class="cifra-num">560+</span>

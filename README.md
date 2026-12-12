@@ -13,7 +13,7 @@ y una calculadora de nómina quincenal para Colombia que cualquiera puede probar
 | Ruta | Qué es |
 |---|---|
 | `index.html` | Portada: proyectos, capacidades y contacto |
-| `caso-cfdi.html` | Caso de estudio: trazabilidad documental y CFDI (México) |
+| `caso-cfdi.html` | Caso de estudio: gestión documental y trazabilidad (México) |
 | `caso-micomercializadora.html` | Caso de estudio: plataforma B2B con facturación DIAN (Colombia) |
 | `nomina.html`, `css/nomina.css` | Interfaz de la calculadora de nómina |
 | `js/nomina-motor.js` | Motor de cálculo, sin interfaz |
