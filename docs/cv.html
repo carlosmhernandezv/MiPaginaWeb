@@ -200,6 +200,12 @@
             margin-bottom: 0;
         }
 
+        /* En las filas breves la fecha va pegada al texto: alineada a la derecha,
+           algunos lectores de PDF la leen como una columna aparte. */
+        .breve .cab {
+            justify-content: flex-start;
+        }
+
         .breve-t {
             font-weight: 600;
         }
@@ -218,7 +224,7 @@
         <h1>Carlos Manuel Hernández Vivas</h1>
         <p class="rol">Analista funcional técnico · Reglas de negocio, datos y sistemas fiscales</p>
         <div class="contacto">
-            Bogotá D.C., Colombia<span class="sep">|</span>318 831 2846<span
+            Bogotá D.C., Colombia<span class="sep">|</span>+57 318 831 2846<span
                 class="sep">|</span>carlosmanuelhernandezvivas@gmail.com<span class="sep">|</span>Inglés B1<span
                 class="sep">|</span>Tiempo completo, remoto o híbrido<br>
             <a href="https://carlosmhernandezv.com">carlosmhernandezv.com</a><span class="sep">|</span>
@@ -232,10 +238,10 @@
     <section>
         <h2>Perfil</h2>
         <p class="perfil">
-            Analista funcional con perfil técnico en dominios donde las reglas no las inventa el programador:
-            facturación electrónica, nómina, inventario y trazabilidad documental. Levanto los requerimientos y los
-            dejo por escrito —historias de usuario, reglas de negocio y criterios de aceptación— antes del código, y
-            llevo el sistema hasta producción.
+            Analista funcional y de requerimientos con perfil técnico en dominios donde las reglas no las inventa
+            el programador: facturación electrónica, nómina, inventario y trazabilidad documental. Levanto y
+            documento los requerimientos —historias de usuario, reglas de negocio y criterios de aceptación—
+            antes del código, y llevo el sistema hasta producción.
         </p>
     </section>
 
@@ -300,16 +306,17 @@
     <section>
         <h2>Competencias</h2>
         <div class="comp">
-            <p><b>Análisis funcional:</b> levantamiento de requisitos · historias de usuario · reglas de negocio ·
-                criterios de aceptación · especificaciones funcionales · modelado de procesos · ingeniería inversa</p>
-            <p><b>Datos:</b> modelado relacional · PostgreSQL (CTE recursivos, triggers) · SQL · migración y
-                conciliación de datos · Alembic</p>
+            <p><b>Análisis funcional:</b> levantamiento y documentación de requerimientos · historias de usuario ·
+                reglas de negocio · criterios de aceptación · especificaciones funcionales · modelado de procesos ·
+                prototipos en Figma</p>
+            <p><b>Datos:</b> SQL · PostgreSQL (CTE recursivos, triggers) · modelado relacional ·
+                migración y conciliación de datos · Excel y VBA</p>
             <p><b>Dominio:</b> CFDI 4.0, catálogos y servicios web del SAT · facturación electrónica DIAN · inventario y kardex ·
                 nómina y legislación laboral colombiana</p>
-            <p><b>Desarrollo:</b> Python · FastAPI · SQLAlchemy Core · TypeScript · JavaScript · Node.js · React · Next.js ·
-                Prisma · Tailwind · VBA</p>
-            <p><b>Calidad y entrega:</b> pytest · Vitest · Playwright · GitHub Actions (CI/CD) · Git · Docker · Figma ·
-                Claude Code</p>
+            <p><b>Desarrollo:</b> Python · FastAPI · API REST · SQLAlchemy Core · TypeScript · JavaScript · Node.js · React ·
+                Next.js · Prisma</p>
+            <p><b>Calidad y entrega:</b> pruebas funcionales y automáticas · GitHub Actions
+                (CI/CD) · Git · IA generativa (Claude Code)</p>
         </div>
     </section>
 
