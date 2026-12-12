@@ -8,7 +8,7 @@
 
     <title>Caso: trazabilidad documental y CFDI 4.0 | Carlos M. Hernández V.</title>
     <meta name="description"
-        content="Cómo reemplacé un Excel con 7.000 líneas de macros VBA por un sistema de trazabilidad documental con ingestión de CFDI 4.0, para un grupo de 17 empresas del sector construcción en México.">
+        content="Cómo reemplacé un Excel con 7.000 líneas de macros VBA por un sistema de trazabilidad documental con ingestión de CFDI 4.0, para un grupo empresarial del sector construcción en México.">
 
     <meta property="og:type" content="article">
     <meta property="og:title" content="Caso: trazabilidad documental y CFDI 4.0">
@@ -49,7 +49,7 @@
             <p class="caso-kicker">Caso de estudio</p>
             <h1>Del Excel de 7.000 líneas a un sistema de trazabilidad fiscal</h1>
             <p class="caso-bajada">
-                Un grupo de 17 empresas del sector construcción en México operaba toda su documentación comercial
+                Un grupo empresarial del sector construcción en México operaba toda su documentación comercial
                 desde un solo archivo <code>.xlsm</code>. Este es el sistema que diseñé y construí para
                 reemplazarlo, en producción desde noviembre de 2026.
             </p>
@@ -71,14 +71,14 @@
             <p class="caso-resumen-titulo">En 30 segundos</p>
             <dl>
                 <dt>Problema</dt>
-                <dd>17 empresas operaban toda su documentación comercial desde un Excel con cerca de 7.000 líneas de
+                <dd>Todo el grupo operaba su documentación comercial desde un Excel con cerca de 7.000 líneas de
                     VBA, con folios que colisionaban y sin trazabilidad entre documentos.</dd>
                 <dt>Qué hice</dt>
                 <dd>Ingeniería inversa del legado, especificación por módulo, prototipo en Figma, construcción,
                     migración de los datos y puesta en producción.</dd>
                 <dt>Resultado</dt>
                 <dd>En producción y aprobado por el cliente. Cualquier factura se recorre hasta su cotización de
-                    origen, con folios sin colisiones y las 17 empresas sobre un solo modelo.</dd>
+                    origen, con folios sin colisiones y todas las empresas del grupo sobre un solo modelo.</dd>
                 <dt>Stack</dt>
                 <dd>Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Next.js 16 · React · Docker · pytest ·
                     GitHub Actions</dd>
@@ -88,7 +88,7 @@
         <section id="el-problema" class="caso-seccion">
             <h2>El problema</h2>
             <p class="caso-entrada">
-                Diecisiete empresas relacionadas gestionaban cotizaciones, órdenes de compra, remisiones y facturas
+                Las empresas del grupo gestionaban cotizaciones, órdenes de compra, remisiones y facturas
                 dentro de un único libro de Excel con macros, en uso diario.
             </p>
 
@@ -108,7 +108,7 @@
                         <li><strong>Más de 40 tablas, 129 endpoints y 38 pantallas</strong> sobre PostgreSQL</li>
                         <li>Folios con secuencias de la base de datos: sin colisiones</li>
                         <li>Cualquier factura se recorre hasta su cotización de origen</li>
-                        <li>Las 17 empresas sobre un solo modelo, sin duplicar la lógica</li>
+                        <li>Todas las empresas del grupo sobre un solo modelo, sin duplicar la lógica</li>
                     </ul>
                 </div>
             </div>
@@ -122,8 +122,8 @@
                     <p>Un CFDI timbrado no se corrige: se conserva íntegro. Todo lo demás vive aparte.</p>
                 </div>
                 <div class="tarjeta-mini">
-                    <p class="tarjeta-mini-titulo">17 empresas, un modelo</p>
-                    <p>Cada razón social con sus folios, su branding y sus contrapartes, sin 17 variantes de código.</p>
+                    <p class="tarjeta-mini-titulo">Varias empresas, un modelo</p>
+                    <p>Cada razón social con sus folios, su branding y sus contrapartes, sin una variante de código por empresa.</p>
                 </div>
                 <div class="tarjeta-mini">
                     <p class="tarjeta-mini-titulo">Operación en marcha</p>
@@ -158,7 +158,7 @@
 
                     <rect x="270" y="40" width="180" height="52" rx="8" class="svg-caja svg-caja-foco" />
                     <text x="360" y="65" class="svg-etiqueta" text-anchor="middle">Materialista</text>
-                    <text x="360" y="82" class="svg-nota" text-anchor="middle">(el grupo: 17 empresas)</text>
+                    <text x="360" y="82" class="svg-nota" text-anchor="middle">(las empresas del grupo)</text>
 
                     <line x1="456" y1="66" x2="524" y2="66" class="svg-linea" marker-end="url(#flecha)" />
 
@@ -205,7 +205,7 @@
             <h2>Lo que entrego antes del código</h2>
             <p>
                 Cada módulo tiene su especificación: qué resuelve, las reglas de negocio numeradas y los criterios
-                de aceptación. Son 30, y cada criterio está ligado a una prueba automática. Este es un fragmento
+                de aceptación. Son 32, y cada criterio está ligado a una prueba automática. Este es un fragmento
                 adaptado de la de recepción en obra.
             </p>
 
@@ -476,7 +476,7 @@
                 </div>
                 <div class="tarjeta-mini">
                     <p class="tarjeta-mini-titulo">El porqué, por escrito</p>
-                    <p>30 especificaciones por módulo y una bitácora de decisiones dentro del repositorio.</p>
+                    <p>32 especificaciones por módulo y una bitácora de decisiones dentro del repositorio.</p>
                 </div>
             </div>
         </section>
@@ -505,7 +505,7 @@
                 </li>
                 <li>
                     <span class="paso-titulo">Construcción con pruebas</span>
-                    <span class="paso-texto">Cerca de 500 pruebas contra una base PostgreSQL real, no contra
+                    <span class="paso-texto">Más de 560 pruebas contra una base PostgreSQL real, no contra
                         simulaciones.</span>
                 </li>
                 <li>
@@ -515,7 +515,7 @@
                 </li>
             </ol>
 
-            <h3 class="caso-subtitulo">20 versiones publicadas</h3>
+            <h3 class="caso-subtitulo">Lo que se ha publicado</h3>
             <p>
                 Desde que entró en producción, casi todo lo publicado sale de lo que pide el equipo que lo usa.
             </p>
@@ -606,19 +606,15 @@
             <h2>Resultados</h2>
             <div class="cifras">
                 <div class="cifra">
-                    <span class="cifra-num">17</span>
-                    <span class="cifra-lbl">empresas sobre un solo sistema</span>
+                    <span class="cifra-num">~7.000</span>
+                    <span class="cifra-lbl">líneas de VBA reemplazadas</span>
                 </div>
                 <div class="cifra">
-                    <span class="cifra-num">20</span>
-                    <span class="cifra-lbl">versiones publicadas</span>
-                </div>
-                <div class="cifra">
-                    <span class="cifra-num">490+</span>
+                    <span class="cifra-num">560+</span>
                     <span class="cifra-lbl">pruebas automáticas</span>
                 </div>
                 <div class="cifra">
-                    <span class="cifra-num">30</span>
+                    <span class="cifra-num">32</span>
                     <span class="cifra-lbl">especificaciones por módulo</span>
                 </div>
             </div>
